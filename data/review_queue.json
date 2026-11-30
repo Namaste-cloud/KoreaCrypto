@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261130_b0c2",
+    "discoveredAt": "2026-11-30T16:04:23+09:00",
+    "title": "미래에셋증권, 내년 2월 '회사채 토큰증권' 발행…토큰증권 본격화",
+    "publisher": "금융소비자뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sdmRoX1JrQjQzbHlIbVI5c2FtVDM1SGJub2o1a0hnaDdWZUU0eGUzN1BuVkNIRGxvNFk3WkN1VDdUeTVmci1RTjNocHBtSWZTa2hsUW96VDZ4SWhkaHE4UENUc0tLb3ZiOHc?oc=5",
+    "matchedEntities": [
+      "org_mirae_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[금융소비자뉴스] 보도: '미래에셋증권, 내년 2월 '회사채 토큰증권' 발행…토큰증권 본격화' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261127_c817",
     "discoveredAt": "2026-11-27T08:33:46+09:00",
     "title": "KB국민은행, 예금토큰 결제 서비스 공개…지급결제 시장 선점",

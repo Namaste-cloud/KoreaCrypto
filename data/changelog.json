@@ -1,5 +1,19 @@
 [
   {
+    "id": "chg_20261130_91",
+    "timestamp": "2026-11-30T16:04:23+09:00",
+    "targetType": "project",
+    "targetId": "proj_kb_sto_v2",
+    "targetName": "기관 디지털자산 시장 동향 모니터",
+    "field": "시장 신호 자동 수집 동기화",
+    "oldValue": null,
+    "newValue": "신규 기사 '미래에셋증권, 내년 2월 '회사채 토큰증권' 발행…토큰증권 본격화' 등 3건 수집 반영",
+    "changeType": "정보 갱신",
+    "evidenceSourceId": "src_auto_b0c2560d",
+    "appliedMode": "자동 수집(검토 큐 연계)",
+    "summary": "자동 수집기를 통해 '금융소비자뉴스' 등에서 최신 동향 기사 3건이 신규 탐지되어 검토 대기열에 등록되었습니다."
+  },
+  {
     "id": "chg_20261130_90",
     "timestamp": "2026-11-30T08:48:51+09:00",
     "targetType": "project",
