@@ -1,5 +1,19 @@
 [
   {
+    "id": "chg_20261201_93",
+    "timestamp": "2026-12-01T18:49:52+09:00",
+    "targetType": "project",
+    "targetId": "proj_kb_sto_v2",
+    "targetName": "기관 디지털자산 시장 동향 모니터",
+    "field": "시장 신호 자동 수집 동기화",
+    "oldValue": null,
+    "newValue": "신규 기사 'KB증권·한화투자증권 손잡았다…토큰증권 시장 공략 본격화' 등 12건 수집 반영",
+    "changeType": "정보 갱신",
+    "evidenceSourceId": "src_auto_3682c5c6",
+    "appliedMode": "자동 수집(검토 큐 연계)",
+    "summary": "자동 수집기를 통해 '매일경제 마켓' 등에서 최신 동향 기사 12건이 신규 탐지되어 검토 대기열에 등록되었습니다."
+  },
+  {
     "id": "chg_20261201_92",
     "timestamp": "2026-12-01T05:57:08+09:00",
     "targetType": "project",
