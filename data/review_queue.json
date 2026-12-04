@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261205_e1f5",
+    "discoveredAt": "2026-12-05T01:42:36+09:00",
+    "title": "KB증권, 벤처투자·토큰증권 투트랙…미래 자본시장 공략",
+    "publisher": "이지경제",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91SzZLdVRoSHlzLVdTWWJMMVk5YzN6Q0xuQjlHeF92blk4d2FHVkdMSUJpSzBCZ2ZoNEUzb1c3aDB2M21NM0IyVUlBSHhEaFlFQ1pyRE5Vb0x6czkwSm5jQkdBdndMdTlUSldyX2p3?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[이지경제] 보도: 'KB증권, 벤처투자·토큰증권 투트랙…미래 자본시장 공략' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261204_dfb4",
     "discoveredAt": "2026-12-04T16:05:38+09:00",
     "title": "KB와 한화, NH와 키움…토큰증권(STO) 초읽기에 증권사 '전략적 맞손' [토큰화 통신]",
