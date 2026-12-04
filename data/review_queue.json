@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261204_dfb4",
+    "discoveredAt": "2026-12-04T16:05:38+09:00",
+    "title": "KB와 한화, NH와 키움…토큰증권(STO) 초읽기에 증권사 '전략적 맞손' [토큰화 통신]",
+    "publisher": "한국금융신문",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83MERYdGFtTjNGTXZsZ25zdk1yYWxXQ0E3eGRJUHNSV3dhdVNDYTQtY3VXSTZwcFBQLUFlZnF3ZjBkZk5OM19Pd2g1eWUzYndJUW9vOE1ncm84OV94RnQ2cms3ZzY5Qmt4b2pBN3FQalVGOUZ6aVpzd3A0S3o?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[한국금융신문] 보도: 'KB와 한화, NH와 키움…토큰증권(STO) 초읽기에 증권사 '전략적 맞손' [토큰화 통신]' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261203_caba",
     "discoveredAt": "2026-12-03T18:57:29+09:00",
     "title": "“MMF·채권도 토큰으로 거래하는 시대”…코스콤·NH·키움 손잡았다",
