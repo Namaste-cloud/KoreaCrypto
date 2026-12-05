@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261206_008f",
+    "discoveredAt": "2026-12-06T07:56:52+09:00",
+    "title": "KB증권·한화투자증권, 사모사채·사모 MMF 토큰증권 컨소시엄 협약",
+    "publisher": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PdW8zUkpwSVFJWDRpSG82azFKdzEwdzZEdEU4SzJwWl9EU0ZOYjZ0dVFVMG1RcEZIcXBBRjEzcHVhQTVtV0FHVzY1LVhtUQ?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[전자신문] 보도: 'KB증권·한화투자증권, 사모사채·사모 MMF 토큰증권 컨소시엄 협약' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261205_e05d",
     "discoveredAt": "2026-12-05T08:40:20+09:00",
     "title": "키움·NH투자증권·코스콤, 정형증권 토큰 공동 발행 … 첫 타자는 사모 MMF",
