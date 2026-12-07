@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261207_d6cb",
+    "discoveredAt": "2026-12-07T12:06:21+09:00",
+    "title": "KB증권, 발행어음 조달자금 기반으로 기업 생애주기별 금융·투자 지원",
+    "publisher": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jbDJ3aTNIM0RXaldqOXBvZ20ya3Vybzk3amV6SXk0U1Q2TldyRXgtbjhQa2YxYk5lZEotdEEwWWRHdkJpYk1ULVRJTTZVR2ZkY1Q4SV8zLVZSazJD?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[뉴스핌] 보도: 'KB증권, 발행어음 조달자금 기반으로 기업 생애주기별 금융·투자 지원' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261207_d79a",
     "discoveredAt": "2026-12-07T06:13:33+09:00",
     "title": "NH투자증권, 키움증권·코스콤과 '정형증권 토큰화' 공동 추진 업무협약",
