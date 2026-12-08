@@ -1,5 +1,45 @@
 [
   {
+    "id": "rev_20261209_93ef",
+    "discoveredAt": "2026-12-09T01:21:54+09:00",
+    "title": "보조금도 '예금토큰'으로…LG CNS, 한은 실증 참여",
+    "publisher": "매일경제 마켓",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lem1PdjRhRGdiX2lpYjJ2Yi00ZUtNLVpWRWdrWElSVGp3Nm9WUzB5QXBfaFlKYkNIcEZZT2d6V1pJall5ZFBmeG5WYUhMWEVYMWc?oc=5",
+    "matchedEntities": [
+      "org_bok"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[매일경제 마켓] 보도: '보조금도 '예금토큰'으로…LG CNS, 한은 실증 참여' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261209_4941",
+    "discoveredAt": "2026-12-09T01:21:54+09:00",
+    "title": "[오늘의 증권] 한국투자증권·메리츠증권·KB증권·미래에셋자산운용·대신증권",
+    "publisher": "파이낸셜리뷰",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QYkZXd1FTUGw4Y3M1ellhVGZHNUJrVV83Vmg2Q1dmUzJfQnZMSHVGajV1LW5wdFJ0X3pHdE9sbnJwSHB4M0l5NFZEc1VLOC14ZF9uSjkwV1hzZjVjZkY3SzlHYy15RU8yNEFIdzdjVlI3SEpYQ3c?oc=5",
+    "matchedEntities": [
+      "org_kb_sec",
+      "org_mirae_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[파이낸셜리뷰] 보도: '[오늘의 증권] 한국투자증권·메리츠증권·KB증권·미래에셋자산운용·대신증권' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261209_7092",
+    "discoveredAt": "2026-12-09T01:21:54+09:00",
+    "title": "[더밸류 브리핑] 오늘의 증권사 소식...한국투자증권·메리츠증권·KB증권",
+    "publisher": "더밸류뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WdUxEMzktWnZtTUpsckpmQlpWbUdWMlBOMHY1eXkzQjB3ZzEwc0lXS3J5a0NORTFjVGZKWnZJclFkdFJZa3FmN05NLTlGSGdMbGlqaQ?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[더밸류뉴스] 보도: '[더밸류 브리핑] 오늘의 증권사 소식...한국투자증권·메리츠증권·KB증권' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261208_0e45",
     "discoveredAt": "2026-12-08T13:05:12+09:00",
     "title": "“지역사랑상품권 디지털 혁신”… 서울시·한은 ‘예금 토큰’ 실증",

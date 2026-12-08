@@ -1,5 +1,19 @@
 [
   {
+    "id": "chg_20261209_107",
+    "timestamp": "2026-12-09T01:21:54+09:00",
+    "targetType": "project",
+    "targetId": "proj_kb_sto_v2",
+    "targetName": "기관 디지털자산 시장 동향 모니터",
+    "field": "시장 신호 자동 수집 동기화",
+    "oldValue": null,
+    "newValue": "신규 기사 '[증권 투데이] 한국투자증권, 토큰증권 전 유형 발행 추진 外' 등 10건 수집 반영",
+    "changeType": "정보 갱신",
+    "evidenceSourceId": "src_auto_7f5807c4",
+    "appliedMode": "자동 수집(검토 큐 연계)",
+    "summary": "자동 수집기를 통해 'DealSite경제TV' 등에서 최신 동향 기사 10건이 신규 탐지되어 검토 대기열에 등록되었습니다."
+  },
+  {
     "id": "chg_20261208_106",
     "timestamp": "2026-12-08T13:05:12+09:00",
     "targetType": "project",

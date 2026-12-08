@@ -1,9 +1,9 @@
 {
   "systemStatus": "정상 가동 중",
   "timezone": "Asia/Seoul (KST)",
-  "lastAttemptAt": "2026-12-08T13:05:12+09:00",
-  "lastSuccessAt": "2026-12-08T13:05:12+09:00",
-  "lastDataChangeAt": "2026-12-08T13:05:12+09:00",
+  "lastAttemptAt": "2026-12-09T01:21:54+09:00",
+  "lastSuccessAt": "2026-12-09T01:21:54+09:00",
+  "lastDataChangeAt": "2026-12-09T01:21:54+09:00",
   "schedule": "매 1시간마다 (GitHub Actions 자동 실행)",
   "collectorHealth": {
     "fsc_crawler": "정상 (200 OK)",
@@ -16,9 +16,9 @@
     "totalProjects": 17,
     "totalPolicies": 7,
     "totalRelations": 53,
-    "totalSources": 360,
+    "totalSources": 370,
     "totalEvents": 14,
-    "totalChangelogs": 106,
-    "pendingReviewCount": 111
+    "totalChangelogs": 107,
+    "pendingReviewCount": 114
   }
 }
