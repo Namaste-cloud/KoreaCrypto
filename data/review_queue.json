@@ -1,5 +1,44 @@
 [
   {
+    "id": "rev_20261208_0e45",
+    "discoveredAt": "2026-12-08T13:05:12+09:00",
+    "title": "“지역사랑상품권 디지털 혁신”… 서울시·한은 ‘예금 토큰’ 실증",
+    "publisher": "문화일보",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBid0FRbWlLc3JmT2o0ZU1ETUFlenc4M0FVWXo3VWtQWThZdkpYVy10Tm5wdk5oTnVmZHhKd0JFcWIwa1JwOUZyOW1kY2xMWUFI?oc=5",
+    "matchedEntities": [
+      "org_bok"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[문화일보] 보도: '“지역사랑상품권 디지털 혁신”… 서울시·한은 ‘예금 토큰’ 실증' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261208_7ec6",
+    "discoveredAt": "2026-12-08T13:05:12+09:00",
+    "title": "블루어드, 신한투자증권 STO 플랫폼 구축 착수…토큰증권 사업 확대",
+    "publisher": "아주경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nZzdBcnU4QmVkaGh4aFBEU0FvcFMxWGVPRnVBdm5kNTFUcjZ3UTI5ekF4OElrUlpPWk9STFFhLWdJOFlMc2QwMlhRWnp6U2NmUTd0TnU4R2NSd9IBWEFVX3lxTE5nSG9ZSWhNVGFIWTlIMTJCYzM2RVFFSDc1ZHd5T08zbHBZVWplQzZtTTBtSG9jZFRxSTZzNEdPbGtIWi1sY1VxTENjejh6LXU5RTUzWk5EMUM?oc=5",
+    "matchedEntities": [
+      "org_shinhan_fg"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[아주경제] 보도: '블루어드, 신한투자증권 STO 플랫폼 구축 착수…토큰증권 사업 확대' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261208_55e4",
+    "discoveredAt": "2026-12-08T13:05:12+09:00",
+    "title": "블루어드, 신한투자증권 STO 플랫폼 구축 사업 착수",
+    "publisher": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YLUcwVXBCdGptcGZobFIwODZaXzh4SHVEaXZvaUFXVjFYMXpKbDh4LUhuRDBMdkZLUmoxdGVEcUVuZUw2dXlSQTYyRmpuUERyZmRXUjlUbUxtN2xKSDhMMnQtVFZGTEduYzB3SdIBckFVX3lxTE5RUkN5OGNxRlhzb19IVGhEMm5RNkU0TUJvX1ZXdkdGMzQ3TmNKLU8wU1I4dXpaSzRFOWxJd2h5UFo3UEt4aS1PU3ZqRm5tekhwRGlGZmI4eGY3eTdVMWhyZkdBa3VMaWlmWGNxQ3RsX01hQQ?oc=5",
+    "matchedEntities": [
+      "org_shinhan_fg"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[머니투데이] 보도: '블루어드, 신한투자증권 STO 플랫폼 구축 사업 착수' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261207_d6cb",
     "discoveredAt": "2026-12-07T12:06:21+09:00",
     "title": "KB증권, 발행어음 조달자금 기반으로 기업 생애주기별 금융·투자 지원",
