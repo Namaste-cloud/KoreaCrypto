@@ -1,5 +1,31 @@
 [
   {
+    "id": "rev_20261209_287d",
+    "discoveredAt": "2026-12-09T11:21:07+09:00",
+    "title": "[증권 NOW] 한국투자증권·KB증권·유진투자증권",
+    "publisher": "위키리크스한국",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOdVpVcDAtUEhSUGV3cTRULV9DYV91RmtCTTZra3hGM0FjTU5iNVpxOWUyQTNzTlBGblE3WGNZMzF1UmpSRmdJQi1MQk9fR09mclVRd3g4clYxZTBtMzdNVE1lWkZkSXptMDdsSXlKcVU?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[위키리크스한국] 보도: '[증권 NOW] 한국투자증권·KB증권·유진투자증권' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261209_ba31",
+    "discoveredAt": "2026-12-09T11:21:07+09:00",
+    "title": "KB증권, 패밀리오피스 고객 대상 세미나 개최",
+    "publisher": "뉴스핌",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nNVNndW9iVFlIczBvM2RqUDBtbngxMXZ0aUhTdmcwRnFyc0ZPTkptdUZFd0U1S0M3dmlwck0wNU05cHQwNTRqeWtIblU3c3hZajNvQTVhMkliUVZO?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[뉴스핌] 보도: 'KB증권, 패밀리오피스 고객 대상 세미나 개최' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261209_93ef",
     "discoveredAt": "2026-12-09T01:21:54+09:00",
     "title": "보조금도 '예금토큰'으로…LG CNS, 한은 실증 참여",
