@@ -1,5 +1,44 @@
 [
   {
+    "id": "rev_20261211_5781",
+    "discoveredAt": "2026-12-11T23:14:19+09:00",
+    "title": "iM뱅크-경상북도·한국은행·포항시·구미시·경산시, 예금토큰 기반 디지털 지급수단 공공분야 적용",
+    "publisher": "시사캐스트",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qc0N4OEZ1azFPcjdBQTFHTU0wSmo0eENmMkJTOFdlZmVhZVZCVHpTcWVYMmhjVW5EM0plN1BNNThsRmJneEdUTHZHUy1iRG5ubTdxdXpaM1VfckZuQW42MlhJcU1sRVRv?oc=5",
+    "matchedEntities": [
+      "org_bok"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[시사캐스트] 보도: 'iM뱅크-경상북도·한국은행·포항시·구미시·경산시, 예금토큰 기반 디지털 지급수단 공공분야 적용' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261211_d8fe",
+    "discoveredAt": "2026-12-11T23:14:19+09:00",
+    "title": "iM뱅크-경북도·한국은행, 예금토큰 기반 공공 지급결제 인프라 구축",
+    "publisher": "팝콘뉴스",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00c19XVmhrR20yenNJMGtrQmxVeFR5azJRS0xsQ1J5TEpGcmJUOXhhazJFSEhyczk1aFVWcEdmSzZkbHhDUk9wSFFZSEJTY3E2X1FrbnM2VjdLQ003ejVOel9fMG1WR3JEZmRPcU95SdIBckFVX3lxTE9IS1c2WVdHeHlyVlMxT3U0dmFtREtYMVdFWi03UzdWLVFDcEdXckNtQWpYVmhkcERNRUIwN1hqVXViWkVFdGZRX0QxVUxKZXMtcVZEZ2VieXQyOS1EUzNHLTlrRnFWd3RBRGNnUnA1dGI5QQ?oc=5",
+    "matchedEntities": [
+      "org_bok"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[팝콘뉴스] 보도: 'iM뱅크-경북도·한국은행, 예금토큰 기반 공공 지급결제 인프라 구축' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261211_afa3",
+    "discoveredAt": "2026-12-11T23:14:19+09:00",
+    "title": "'독보적 IB' 내건 강진두, KB증권 단독 체제…WM·IB 시너지 강화",
+    "publisher": "뉴스투데이",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pWVVPalU0enliRmZIaWNnNVVyM3RqLXloNnVhX3kxYzA2djZhUHNtTGltZjdwLW0wWk5lUHJvWUlXWjhVSDNBUk1rUzdNU0RVcC1vNENnV200QVlrX1E?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[뉴스투데이] 보도: ''독보적 IB' 내건 강진두, KB증권 단독 체제…WM·IB 시너지 강화' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261210_0b32",
     "discoveredAt": "2026-12-10T15:37:01+09:00",
     "title": "NH투자증권, 키움증권·코스콤과 맞손…'정형증권 토큰화' 공동 추진",
