@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261213_d0c9",
+    "discoveredAt": "2026-12-13T08:50:04+09:00",
+    "title": "KB증권, 캔톤재단·웨이브릿지와 디지털자산 인프라 구축 MOU",
+    "publisher": "브릿지경제",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SQmxJZk12bzUyZVpUWXN6ZWRHOVlaLXRQOU13NlQ4TXQ1SWRhMkw0bW8xMFdZUlZXRkJaMmVRRXpPcDdHaWMtcmJPbkg0OUdPMVpiTFRSZw?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[브릿지경제] 보도: 'KB증권, 캔톤재단·웨이브릿지와 디지털자산 인프라 구축 MOU' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261211_5781",
     "discoveredAt": "2026-12-11T23:14:19+09:00",
     "title": "iM뱅크-경상북도·한국은행·포항시·구미시·경산시, 예금토큰 기반 디지털 지급수단 공공분야 적용",
