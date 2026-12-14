@@ -1,5 +1,32 @@
 [
   {
+    "id": "rev_20261214_afe0",
+    "discoveredAt": "2026-12-14T13:12:51+09:00",
+    "title": "NHN KCP, 신한은행과 예금토큰 결제 연동 구축…온라인 가맹점 도입 지원",
+    "publisher": "경향신문",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NeWVJUEU2OW4tR0NPTE5lQktIdW4zX2JHQXhpT3ZoMi1CUXd6NXFqdXEtWkxaRlJvUFA3SkNsc0h2ZUgzVm5uQ1lNSmdnY3d3NVdCZFJVVE4tVVppbFhV?oc=5",
+    "matchedEntities": [
+      "org_shinhan_fg",
+      "org_bok"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[경향신문] 보도: 'NHN KCP, 신한은행과 예금토큰 결제 연동 구축…온라인 가맹점 도입 지원' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261214_508b",
+    "discoveredAt": "2026-12-14T13:12:51+09:00",
+    "title": "KB증권·한화투자증권, 토큰증권 사업 맞손…상품·인프라 공동 개발",
+    "publisher": "인포스탁데일리",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1najlaTzhXOTI5cDBKSGxkV1pBZDhUWGg1NkdpVkdHRGxEUnRkZVRpZHl2MFZPeGE1bGtDbWNXdk9oYzlfRW8ya2RnRURnVzZMZG5WcWZhb2ZLZU03NkFRejFORnJkSW8zU0JDU2RPQlU3OGR1MWc?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[인포스탁데일리] 보도: 'KB증권·한화투자증권, 토큰증권 사업 맞손…상품·인프라 공동 개발' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261213_d0c9",
     "discoveredAt": "2026-12-13T08:50:04+09:00",
     "title": "KB증권, 캔톤재단·웨이브릿지와 디지털자산 인프라 구축 MOU",
