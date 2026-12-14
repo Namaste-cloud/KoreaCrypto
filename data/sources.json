@@ -1,5 +1,77 @@
 [
   {
+    "id": "src_auto_fe3a713e",
+    "title": "거래소 지분 20% 제한 실효성 논란…“소유보다 운영 규제”",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Hdm5pNHY0TXF0VW56SVYtVzlmU09SLVVGNUhNeUhPT0tLTDd3dVdXLXBObWtCT3drczN2UmRaXzNtbHNfYjZTX2Z2eW1LQ2JpREpja2tibS1UZDNkNnctVVZ4b2dOdVNnWFJPeQ?oc=5",
+    "publisher": "뉴시안",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-14",
+    "eventDate": "2026-12-14",
+    "verifiedDate": "2026-12-15",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_28e3d604",
+    "title": "디지털자산기본법, 2028년 시행 유력…“외환·파생거래 등 허용해야”",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GcWx5Qnp4NU1Scmw2YlhGZUlsczIySG1uR0g5WTR5VGNrMS1SLXRpaG5ZbU16TDhVckMydjNHeUZrUm8xZWVOYm84WDBYV1NIQjR0NTRMbjFraVdfZFFCMXc4MF9BbFViSTRN?oc=5",
+    "publisher": "시사오늘",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-14",
+    "eventDate": "2026-12-14",
+    "verifiedDate": "2026-12-15",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_a2cf0c80",
+    "title": "“스테이블코인 은행 과반 풀면 경제효과 13조원 커져”…디지털자산법 국회 토론회",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0dklaTHhyOEFNRXQydlRKeUNoN2dldThFZkhVYml0XzB3LW05clMydHhPQlN5Z19SUG1PNTdULWV2TFg4UnZVcjEyYVZ1QQ?oc=5",
+    "publisher": "전자신문",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-14",
+    "eventDate": "2026-12-14",
+    "verifiedDate": "2026-12-15",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_b3e1751b",
+    "title": "BNK경남은행, '프로젝트 한강 2단계' 혁신금융서비스 사업자 신규 지정…예금토큰 기반 결제 실증 돌입",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rWGdQWHRCU3dSQmw0UE9zZUtIZE1SaHVsM1F4YnMxdDg5V3M4RGJvaWJPQldWUnNRRHpZb1hFc1d2ajYtdXRDbHpaaldDT25KaHpDRFBCc0hRSTFxOEFzdXotRWhOVW5OZlE?oc=5",
+    "publisher": "퍼블릭뉴스통신",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-11",
+    "eventDate": "2026-12-11",
+    "verifiedDate": "2026-12-15",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_abbcdb10",
+    "title": "NHN KCP, 신한은행 ‘프로젝트 한강’ 2단계 예금토큰 결제 연동 개발 완료",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RakVrR2thLTdRMU5UY0N5cXBWTG85ckRONjdiYVVaVTNKMHJTeE13Nnk4UEFUWEZMLWYyZm1IUXlXYWRmYzNxQ3VLWm42bV9FalZ2QXpDYThWZW1ROVpkVFFxS0M?oc=5",
+    "publisher": "서울경제TV",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-14",
+    "eventDate": "2026-12-14",
+    "verifiedDate": "2026-12-15",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_ab3d2506",
+    "title": "조각투자 넘어 채권·MMF로…증권사, STO 전략 다변화",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qY2tyVXVBWm9ibnl4Ujh0QkV4T1FWZDRKLVRSQm1NUGpiYkZPdDI3dWkybmlIUURzN25BX2wyd3VSUVN5SWtkUE9iZ29yT2RyZTdQd2tKd19LUUNjLXdEd3dxYllPeDlma3diNg?oc=5",
+    "publisher": "ER 이코노믹리뷰",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-14",
+    "eventDate": "2026-12-14",
+    "verifiedDate": "2026-12-15",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
     "id": "src_auto_ca0c14b6",
     "title": "[정책 해설] 원화 스테이블코인 인가, 은행 지분보다 상환 능력…거래소 20% 제한 삭제 제안",
     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3bVVZTFE3R0R3U01uLU1QeGpPaHNyelo0YmpuMmZ3emppYjlXdHItRUVnWnNCT2hxSm9hb1hnMjF4NnRvY2w1cmtR?oc=5",

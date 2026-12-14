@@ -1,5 +1,19 @@
 [
   {
+    "id": "chg_20261215_117",
+    "timestamp": "2026-12-15T07:05:18+09:00",
+    "targetType": "project",
+    "targetId": "proj_kb_sto_v2",
+    "targetName": "기관 디지털자산 시장 동향 모니터",
+    "field": "시장 신호 자동 수집 동기화",
+    "oldValue": null,
+    "newValue": "신규 기사 '조각투자 넘어 채권·MMF로…증권사, STO 전략 다변화' 등 6건 수집 반영",
+    "changeType": "정보 갱신",
+    "evidenceSourceId": "src_auto_ab3d2506",
+    "appliedMode": "자동 수집(검토 큐 연계)",
+    "summary": "자동 수집기를 통해 'ER 이코노믹리뷰' 등에서 최신 동향 기사 6건이 신규 탐지되어 검토 대기열에 등록되었습니다."
+  },
+  {
     "id": "chg_20261214_116",
     "timestamp": "2026-12-14T13:12:51+09:00",
     "targetType": "project",
