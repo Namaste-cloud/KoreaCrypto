@@ -1,5 +1,65 @@
 [
   {
+    "id": "src_auto_02ead5ea",
+    "title": "NHN KCP, 신한은행 예금토큰 온라인 결제 인프라 구축… 연동 개발 마무리",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaDJteTBzazZPVHhSN2gtN05DcVB4SFgyNzV5UmhSUnRIeV8zeEFyeDVab2hTTkF0ZllmMnFaQ3drNC1NOU8xVDJpMG14N0o0TFNwaFB6OFdVUFZhbkphWFIxd3hYQnFGcTFKVFFzdVU3aUc0SkozLVk3MDR3b0ZVTA?oc=5",
+    "publisher": "이데일리",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-15",
+    "eventDate": "2026-12-15",
+    "verifiedDate": "2026-12-16",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_03144e21",
+    "title": "예금 토큰 도입한 지자체 행정효율 기대… 민간은 개방성 과제",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPclFUMmtSbFNKX3ZtSGVySGFaTWV5WTkzNFMtOUpyNWE1bkdOZlFmb2lHcGlZWmp6bndkbVgtLWhLTHJyY0RMZFVDMHROMEU5WTJhRUlfSWlCWHhBWkFXLXVnV0g5WU1BRWVEUm0tRnpXTnJudDdueFNnWjBMbE9RctIBlAFBVV95cUxObElTZjRwUEZzMk9JRl94WG82cS0tRnFqMGhNSnlEclFyMnN5T1pQMDc0RTB1dVdJbEdYZndiWEF5b0J0dlZPa1JpM0V2SlV4VTRObGg5WlNLSHExMnNLRFdhb2ZvajRYdTlEZFIxWmp6a2VDYXVoYVlyZFZfLTlhZ0ppT09UdXJlM0t2X1NDMWRfOGNr?oc=5",
+    "publisher": "Chosunbiz",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-15",
+    "eventDate": "2026-12-15",
+    "verifiedDate": "2026-12-16",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_cb920c47",
+    "title": "NHN KCP, 신한은행과 예금토큰 결제 연동 개발 완료…내년 1분기 서비스 목표",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00OFAwX3B0WWRnek1VZVRiV2d3ZWk1aW5ha1VCQ1E5ajhYSVN4M0hHZkJsM1VvZlN0U0dfU1dzay0xbXM2XzF2ZWJPVWFsMVI0RGdWY2hob0FJMTBBTmxvTkZnQVVYZ0Jo?oc=5",
+    "publisher": "테크월드",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-15",
+    "eventDate": "2026-12-15",
+    "verifiedDate": "2026-12-16",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_978ae35d",
+    "title": "NHN KCP, 디지털 지갑에 든 '예금토큰', 온라인 쇼핑 때 쓴다…내년 3월 개시 예정",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1OXJsd3dUQ2JSWmFTcF8ySjNNcEV4cXllZmRJcUE3VUN3LU9QNGhHdllySHFYb1VmQ2JnbzZsRmloUS0zVjEwTnNfNDJxQ0lyZXQtZ0tjTkFWdw?oc=5",
+    "publisher": "한국경제",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-15",
+    "eventDate": "2026-12-15",
+    "verifiedDate": "2026-12-16",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_014c0e39",
+    "title": "[토큰증권 시대②] 증권가, '자체·공유·공동망' 3色 인프라로 시장 선점 경쟁",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZUmgyQXhIcEROM1VHR2s1eUZNZjVOM0lCdTFUVUl2Y2NvSGh4NGIwOC0zQ3NmQUhzSmNncXN3TVhvVkNMTU84MUVuMnA0cW9wbnBuWUZmRE9MT1h0cmE0VG5IRnJqbUtrM2d3bg?oc=5",
+    "publisher": "굿모닝경제",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-15",
+    "eventDate": "2026-12-15",
+    "verifiedDate": "2026-12-16",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
     "id": "src_auto_fe3a713e",
     "title": "거래소 지분 20% 제한 실효성 논란…“소유보다 운영 규제”",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Hdm5pNHY0TXF0VW56SVYtVzlmU09SLVVGNUhNeUhPT0tLTDd3dVdXLXBObWtCT3drczN2UmRaXzNtbHNfYjZTX2Z2eW1LQ2JpREpja2tibS1UZDNkNnctVVZ4b2dOdVNnWFJPeQ?oc=5",
