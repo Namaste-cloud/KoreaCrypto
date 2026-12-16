@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261216_5915",
+    "discoveredAt": "2026-12-16T16:54:08+09:00",
+    "title": "'증권사 이탈 막자'…코스콤, STO플랫폼 '멀티체인' 전환",
+    "publisher": "마켓인",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3VHdveHRpQlhxeUV5bmhMZlB4T296VWVWQU1MaGRBSDBXYllHekVTM1k3d3pCbVE4ZVctNVBCRTlsckxqdEh1Y2loa2dseXJNeGU3VmlpYkFReHd5a1JyS0VzRzdpaUg3NUxIVE01MV9pODA?oc=5",
+    "matchedEntities": [
+      "org_koscom"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[마켓인] 보도: ''증권사 이탈 막자'…코스콤, STO플랫폼 '멀티체인' 전환' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261216_02ea",
     "discoveredAt": "2026-12-16T01:30:37+09:00",
     "title": "NHN KCP, 신한은행 예금토큰 온라인 결제 인프라 구축… 연동 개발 마무리",

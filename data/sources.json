@@ -1,5 +1,77 @@
 [
   {
+    "id": "src_auto_5915bca1",
+    "title": "'증권사 이탈 막자'…코스콤, STO플랫폼 '멀티체인' 전환",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3VHdveHRpQlhxeUV5bmhMZlB4T296VWVWQU1MaGRBSDBXYllHekVTM1k3d3pCbVE4ZVctNVBCRTlsckxqdEh1Y2loa2dseXJNeGU3VmlpYkFReHd5a1JyS0VzRzdpaUg3NUxIVE01MV9pODA?oc=5",
+    "publisher": "마켓인",
+    "docType": "언론 보도",
+    "publishedDate": "2026-06-24",
+    "eventDate": "2026-06-24",
+    "verifiedDate": "2026-12-16",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_98b2ca6c",
+    "title": "원화 스테이블코인, 준비자산 100% 확보해도 '코인런' 위험…법안 보완 필요",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLME5lOVV5OWdSbkQyaDVUOFFNc1Rkbk1HSjZYRTZBN0lwNDlrd09wWnd2UVN0OUZGbnFCZm5GR1JCZG82VVE3NE5QdzFuTXc1?oc=5",
+    "publisher": "블루밍비트",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-16",
+    "eventDate": "2026-12-16",
+    "verifiedDate": "2026-12-16",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_8e47e6fa",
+    "title": "美는 스테이블코인 인가 돌입했는데…韓, 발행주체 논쟁 '발목'",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84cW9zUDM2bVJhTG9Mek5DamlLakotdURWN2N3OF85QUdrd2JGNk9tSU9qdDY5N3hsVm1FYjMtbkhRMWFON3JTVHdjNnkyemdFbFo1T3dB?oc=5",
+    "publisher": "지디넷코리아",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-16",
+    "eventDate": "2026-12-16",
+    "verifiedDate": "2026-12-16",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_3f00061b",
+    "title": "\"준비자산 100% 쌓아도 대량 상환 땐 지급 부족 우려\"…스테이블코인 법안 보완 주장",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tNkRmZGJ1VWZOeGNHMThJV3M3VnBtQTJTSmxHM0gyZ2tyN1BqU216WUhZaUFOR2JMUGJFdVVDT2loTmpoNWpRSmdXRjBVeGFWVnU2V2pSUTI1cE1qcDZDdDR2SFY?oc=5",
+    "publisher": "경인방송 뉴스",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-16",
+    "eventDate": "2026-12-16",
+    "verifiedDate": "2026-12-16",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_ef45a58d",
+    "title": "원화 스테이블코인 법안, 위기 대응 장치 '미흡' …MRI, 상환불능 우려 제기",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKQ25MMDM2ZHNWa3pueHVtYzQwc3R3dVd3VTZBcU9qY3h5U3lQeF83QnZsY3BwLUg5UnlrbEdkSmNFbUxqRjgzbndqeE1vQVNna3F3NFN4VkhMYzlFTWtfYlpCeDNHc1NR?oc=5",
+    "publisher": "테크월드",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-16",
+    "eventDate": "2026-12-16",
+    "verifiedDate": "2026-12-16",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_2f51feff",
+    "title": "조각투자 넘어 주식까지…증권사 STO 영토 확장",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yVXM0Y2FQc1ZPSjZwOHYwUU9Mb25UcF9pY1dIbzREUTFUcGZBZDNralpLN3QwaXpHYnVtcUM2Ym16WEJaZmp3dDhNMlNNaTlxOFNrYjg2YWozUEFDb3pFOElTcERhUQ?oc=5",
+    "publisher": "PRESS9",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-16",
+    "eventDate": "2026-12-16",
+    "verifiedDate": "2026-12-16",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
     "id": "src_auto_02ead5ea",
     "title": "NHN KCP, 신한은행 예금토큰 온라인 결제 인프라 구축… 연동 개발 마무리",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaDJteTBzazZPVHhSN2gtN05DcVB4SFgyNzV5UmhSUnRIeV8zeEFyeDVab2hTTkF0ZllmMnFaQ3drNC1NOU8xVDJpMG14N0o0TFNwaFB6OFdVUFZhbkphWFIxd3hYQnFGcTFKVFFzdVU3aUc0SkozLVk3MDR3b0ZVTA?oc=5",
