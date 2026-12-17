@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261218_929d",
+    "discoveredAt": "2026-12-18T04:35:57+09:00",
+    "title": "한화투자증권-KB증권, 토큰증권 맞손",
+    "publisher": "이투데이",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvV25MYUg4cXBKeUZhdzY1VzZha3dMbW1SSVNJVDIxX2RTajRYSWNZQk8xTTV3eFduWmdEbzNLVmVtQVVrTURjXzdlX2dkS2NBSXBkdFVvV1hDcFo1aVJSWlR3RzZkY2hp?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[이투데이] 보도: '한화투자증권-KB증권, 토큰증권 맞손' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261217_3789",
     "discoveredAt": "2026-12-17T03:44:06+09:00",
     "title": "KB증권, 신보 유동화수익증권 1·2차 발행 주관",
