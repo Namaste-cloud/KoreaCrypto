@@ -1,5 +1,31 @@
 [
   {
+    "id": "rev_20261225_d5ad",
+    "discoveredAt": "2026-12-25T06:08:23+09:00",
+    "title": "코스콤, 코리아 핀테크 위크 2026서 토큰증권 공동플랫폼·금융 AI 선보인다",
+    "publisher": "디지털데일리",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wRDhNX3dEUVdYZHUySG16RHNYQTctZVBzZDhoc2RERW1uYy1BZWJjSHdDMFJXN0xRaFdSTWVuTXJKbDA5NDQ2TkxrYV9NUGwxWXlCeVJDUGVkSEpMN2k1dFA1RE0?oc=5",
+    "matchedEntities": [
+      "org_koscom"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[디지털데일리] 보도: '코스콤, 코리아 핀테크 위크 2026서 토큰증권 공동플랫폼·금융 AI 선보인다' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261225_85b8",
+    "discoveredAt": "2026-12-25T06:08:23+09:00",
+    "title": "KB·한화·삼성·유진證, 토큰증권 4사 연합…인프라·상품 공유",
+    "publisher": "주간한국",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96aWkwN3IzZjM4UHl6NkF1TUhwSWN2bzRkd3UtLTJtTmlGdVB3U0V5NU1OdXVLMEVXUmlGNUU0bkVFVUxDWVEyT0xhNGE3bF85aV9uYXlFaUgwUlIyb0lrSHhBeloyOF9tMEp1anEyaklQSkhh0gF0QVVfeXFMT3ppaTA3cjNmMzhQeXo2QXVNSHBJY3ZvNGR3dS0tMm1OaUZ1UHdTRXk1TU51dUswRVdSaUY1RTRuRUVVTENZUTJPTGE0YTdsXzlpX25heUVpSDBSUjJvSWtIeEF6WjI4X20wSnVqcTJqSVBKSGE?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[주간한국] 보도: 'KB·한화·삼성·유진證, 토큰증권 4사 연합…인프라·상품 공유' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261225_9c4a",
     "discoveredAt": "2026-12-25T00:30:25+09:00",
     "title": "KB·한화·삼성·유진證, 토큰증권 시장 공략 맞손",
