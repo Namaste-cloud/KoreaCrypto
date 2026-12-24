@@ -1,5 +1,83 @@
 [
   {
+    "id": "rev_20261224_ea3c",
+    "discoveredAt": "2026-12-24T16:09:28+09:00",
+    "title": "두나무·네이버, 산타는 없었다...좁아진 두나무 선택지",
+    "publisher": "뷰어스",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKYVhHNVhPeXZDbkxmOEN2b0FKd0J4dFQzeVJNQ1JVX3dhNGt1TE5XSXBkN0ZtbldQQ3JnTlM1akw1NVBCWUdDX0VuNHdXdF9mdVdpUi1BMW0?oc=5",
+    "matchedEntities": [
+      "org_upbit"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[뷰어스] 보도: '두나무·네이버, 산타는 없었다...좁아진 두나무 선택지' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261224_d442",
+    "discoveredAt": "2026-12-24T16:09:28+09:00",
+    "title": "토큰증권 사업 'KB·한화·삼성·유진' 4개 증권사 협력 MOU",
+    "publisher": "공감신문",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QejNLaDBfcmhQUDJtb2RxWF9PS0ZDTWYtb3pDT0dfektoUVM5RW1ibnBMd2dPd2NjdC13czFzNVRIZDBpV2twazhud2lyM1A0TWl3TWVhNEsxYzNZc1dUamgxdzJ2OVot?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[공감신문] 보도: '토큰증권 사업 'KB·한화·삼성·유진' 4개 증권사 협력 MOU' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261224_b919",
+    "discoveredAt": "2026-12-24T16:09:28+09:00",
+    "title": "“토큰증권 생태계 키운다”…KB증권 등 4개사, 인프라·교차판매 맞손",
+    "publisher": "투데이신문",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96UlRUc0l6RVFwUDlna3E4bk5tVkVvMTVVbnF6aFpXS1lkXzRDbUNiY01mOG5qTS15NXFjUDNGbjJ4ZVd0V0RDWHVqN3NzanNMRUlXLXhfQnl4bURjVWQ2aThsVTVuWkgwN0kw0gFvQVVfeXFMUHlVWXVHWFlNazhKMTVCS291RXJacVdVNFZqeFRreDNMMGtCX2FXdTFtLTc0bVVBLUhXazczekVnRVBzUi1uaHJkcFFSTWhVUklUZE5oYnBjc0c3eFk1b2d4RXAxNlZXMF9BWWx2bVNv?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[투데이신문] 보도: '“토큰증권 생태계 키운다”…KB증권 등 4개사, 인프라·교차판매 맞손' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261224_cff1",
+    "discoveredAt": "2026-12-24T16:09:28+09:00",
+    "title": "KB·한화·삼성·유진증권, 토큰증권 사업 협력 MOU",
+    "publisher": "매일경제 마켓",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WRWtIZFdSbDE2RnFNdFdsTDVXczhSNVNkN0sxajlBRFdYWHoxMlNzbTRaNHVpZ1AzS1ZvMnA1OEstNi1TT0h5NmdUQ1RkeWREanc?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[매일경제 마켓] 보도: 'KB·한화·삼성·유진증권, 토큰증권 사업 협력 MOU' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261224_2d04",
+    "discoveredAt": "2026-12-24T16:09:28+09:00",
+    "title": "KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 협력",
+    "publisher": "인더스트리뉴스",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCRXNYSTRpenVUanBpUlRyRGVjMWEyanRSUXNwNXpCYXByZk9vMDcwdHg2cEhRZ0dVMFVCZ2MxQ3FQVjFGNnEwUERXVl9wbUFGWTBMMklLb3pyTGtRcUMtTURTRG41eVNCUWR6SzBZYVF6UQ?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[인더스트리뉴스] 보도: 'KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 협력' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261224_0053",
+    "discoveredAt": "2026-12-24T16:09:28+09:00",
+    "title": "KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 MOU",
+    "publisher": "전자신문",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yVEl3RURCRE5vWGtiUjNUVmZtQVhRRzdVM1ZKQl9OeWprSUk5c3RMOWxIN1dGRER1bnNGOFZLOEpSTk44VWc4b2JCOE9TZw?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[전자신문] 보도: 'KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 MOU' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261221_b6ab",
     "discoveredAt": "2026-12-21T08:16:14+09:00",
     "title": "30일 서울 여의도 한화투자증권 본사에서 열린 토큰증권 컨소시엄 사업 협력을 위한 업무협약식에서 KB증권 강진두 대표이사(오른쪽)와 한화투자증권 장병호 대표이사(왼쪽)가 기념촬영을 하고 있다.(사진=KB증권)",

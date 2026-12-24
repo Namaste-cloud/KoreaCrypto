@@ -1,5 +1,19 @@
 [
   {
+    "id": "chg_20261224_142",
+    "timestamp": "2026-12-24T16:09:28+09:00",
+    "targetType": "project",
+    "targetId": "proj_kb_sto_v2",
+    "targetName": "기관 디지털자산 시장 동향 모니터",
+    "field": "시장 신호 자동 수집 동기화",
+    "oldValue": null,
+    "newValue": "신규 기사 'KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 MOU' 등 6건 수집 반영",
+    "changeType": "정보 갱신",
+    "evidenceSourceId": "src_auto_00533683",
+    "appliedMode": "자동 수집(검토 큐 연계)",
+    "summary": "자동 수집기를 통해 '전자신문' 등에서 최신 동향 기사 6건이 신규 탐지되어 검토 대기열에 등록되었습니다."
+  },
+  {
     "id": "chg_20261224_141",
     "timestamp": "2026-12-24T04:49:53+09:00",
     "targetType": "project",
