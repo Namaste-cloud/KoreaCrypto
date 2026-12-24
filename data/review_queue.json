@@ -1,5 +1,31 @@
 [
   {
+    "id": "rev_20261225_9c4a",
+    "discoveredAt": "2026-12-25T00:30:25+09:00",
+    "title": "KB·한화·삼성·유진證, 토큰증권 시장 공략 맞손",
+    "publisher": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LOVUyMVAyWlhRaFpVWUtjLXU1eUx0YXpXd1JrTWRjaW1mLXZsTjFXbU9meG1US09neUxkODVjZEcycHdLcmIxa3I3dmpESzNGVThtZDZGY1pwZw?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[파이낸셜뉴스] 보도: 'KB·한화·삼성·유진證, 토큰증권 시장 공략 맞손' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261225_c596",
+    "discoveredAt": "2026-12-25T00:30:25+09:00",
+    "title": "KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 협력…교차판매 검토",
+    "publisher": "포춘코리아",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0SmRobGYtTE1CX2xSMDg0cDNPaXlrbEZzZWNJel9keVJmR3NpTHZNWmNoUTUxQVdfUEI0eVl5TURlU1hqWTJjemtqd3RjUF9GeThWb0pwWGtILWxJVTFxMFhuaHBJTGlpR1V6MVQwTFdnZ9IBdkFVX3lxTE0tS0g0N2lZNXFBM3FOakVidWVFYXNxeG5LWC1EUkU0YXRrZmVvUTZVZlF3OWNXaHlrSjgwYk96ZHBVTnFWTzVlMHNyYW42ZV9oeDlFUS13ZlVjcTFnaU1nUndhemNQSWlsV1NjaE5yak9mQ2tWT2c?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[포춘코리아] 보도: 'KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 협력…교차판매 검토' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261224_ea3c",
     "discoveredAt": "2026-12-24T16:09:28+09:00",
     "title": "두나무·네이버, 산타는 없었다...좁아진 두나무 선택지",

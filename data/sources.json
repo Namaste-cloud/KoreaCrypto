@@ -1,5 +1,53 @@
 [
   {
+    "id": "src_auto_e88f277f",
+    "title": "'토큰증권'인데 거래는 원화로?…\"스테이블코인은 시기상조\"",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aZXdMSzJPMjlHOUhpUi1kaVN4cGFYUUZHTXhCbE0tY1lpQUtUOFpOSnhfa2JueHpHVHBQSzEtSmxSelJXMWFCV1dJU2YxaW9R?oc=5",
+    "publisher": "블루밍비트",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-24",
+    "eventDate": "2026-12-24",
+    "verifiedDate": "2026-12-25",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_932f7594",
+    "title": "[심층리포트] 예금토큰 실거래 내년으로, 서울페이플러스 정산 실증은 6월 착수",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzbFNpel83d050U09xbmZPQXd0eGtsdVFGRXdlSEI0OVRlU3dKOUd4TmlwbDV6R2hGNDZ6a3dBUXNCXzhTSVNZWmhYUWQ3elNtZkZ5NHBaaDB0MGVFZndzNDhBQVZlUExpOXNxRkRsOHDSAXRBVV95cUxOZmV0QXpGNzJ5VVVwR2ZRTHpFdVNIU3hkdi1HRXJtWDRwbDQ5YlRSZVRyNk10V0doZU51M2dsRThHcVlCU0M5YVVWOVJWS3MwY1Azck0wTDV5bWs0S2doZ01IMVk5elR3ZzNKejN5dU44eV9tQQ?oc=5",
+    "publisher": "한국데이터경제신문",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-22",
+    "eventDate": "2026-12-22",
+    "verifiedDate": "2026-12-25",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_9c4a89bd",
+    "title": "KB·한화·삼성·유진證, 토큰증권 시장 공략 맞손",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LOVUyMVAyWlhRaFpVWUtjLXU1eUx0YXpXd1JrTWRjaW1mLXZsTjFXbU9meG1US09neUxkODVjZEcycHdLcmIxa3I3dmpESzNGVThtZDZGY1pwZw?oc=5",
+    "publisher": "파이낸셜뉴스",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-24",
+    "eventDate": "2026-12-24",
+    "verifiedDate": "2026-12-25",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_c59631f6",
+    "title": "KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 협력…교차판매 검토",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0SmRobGYtTE1CX2xSMDg0cDNPaXlrbEZzZWNJel9keVJmR3NpTHZNWmNoUTUxQVdfUEI0eVl5TURlU1hqWTJjemtqd3RjUF9GeThWb0pwWGtILWxJVTFxMFhuaHBJTGlpR1V6MVQwTFdnZ9IBdkFVX3lxTE0tS0g0N2lZNXFBM3FOakVidWVFYXNxeG5LWC1EUkU0YXRrZmVvUTZVZlF3OWNXaHlrSjgwYk96ZHBVTnFWTzVlMHNyYW42ZV9oeDlFUS13ZlVjcTFnaU1nUndhemNQSWlsV1NjaE5yak9mQ2tWT2c?oc=5",
+    "publisher": "포춘코리아",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-24",
+    "eventDate": "2026-12-24",
+    "verifiedDate": "2026-12-25",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
     "id": "src_auto_ea3ce19e",
     "title": "두나무·네이버, 산타는 없었다...좁아진 두나무 선택지",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKYVhHNVhPeXZDbkxmOEN2b0FKd0J4dFQzeVJNQ1JVX3dhNGt1TE5XSXBkN0ZtbldQQ3JnTlM1akw1NVBCWUdDX0VuNHdXdF9mdVdpUi1BMW0?oc=5",
