@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261225_a99d",
+    "discoveredAt": "2026-12-25T11:14:37+09:00",
+    "title": "KB·한화·삼성·유진투자증권, 토큰증권 인프라 공동 활용 추진",
+    "publisher": "FETV",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CeE9JNDJmbkVPc3d3NmNJVnVTUGI0SG5ZWnoxdmNQTzJuZDZEV0EwSmhvOXFOa0JhX3Bscm1LQWh4bDE4TFVSVTd4azhVQ0t3U1FsMUJTUzRtWFduR0YwbUVkRWt0dGFS?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[FETV] 보도: 'KB·한화·삼성·유진투자증권, 토큰증권 인프라 공동 활용 추진' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261225_d5ad",
     "discoveredAt": "2026-12-25T06:08:23+09:00",
     "title": "코스콤, 코리아 핀테크 위크 2026서 토큰증권 공동플랫폼·금융 AI 선보인다",
