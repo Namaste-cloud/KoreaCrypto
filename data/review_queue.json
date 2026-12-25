@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261226_53be",
+    "discoveredAt": "2026-12-26T07:36:13+09:00",
+    "title": "[증권 투데이] KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 협력 外",
+    "publisher": "DealSite경제TV",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rS0VFVnM0QWI3aW5HSHExUXBnYURjUlFtWXk3bU9KdnVVWkcyZjFLVDVIa2RMV3M0dEwtNXM5S0NXaTFydk9RZVpDNGlMdUxlZTlCMmZn?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[DealSite경제TV] 보도: '[증권 투데이] KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 협력 外' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261225_a99d",
     "discoveredAt": "2026-12-25T11:14:37+09:00",
     "title": "KB·한화·삼성·유진투자증권, 토큰증권 인프라 공동 활용 추진",
