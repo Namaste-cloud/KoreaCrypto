@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261226_121b",
+    "discoveredAt": "2026-12-26T11:48:23+09:00",
+    "title": "“토큰증권 시장 선점하자”…KB·한화·삼성·유진투자증권 손잡았다",
+    "publisher": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52eVVNQWc4UmdUOW9rTFpqd0FHWXEwMm9BOTdXNmNZVFlLX3VPQzZfQ2VYRFBtaG54d3dUM2JlT2ZFZ3dCX0NoY2d1MnJobkFuU1E?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[매일경제] 보도: '“토큰증권 시장 선점하자”…KB·한화·삼성·유진투자증권 손잡았다' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261226_53be",
     "discoveredAt": "2026-12-26T07:36:13+09:00",
     "title": "[증권 투데이] KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 협력 外",
