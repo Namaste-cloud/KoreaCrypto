@@ -1,5 +1,31 @@
 [
   {
+    "id": "rev_20261227_cc60",
+    "discoveredAt": "2026-12-27T09:26:12+09:00",
+    "title": "금융위 '디지털자산기본법' 결국 해 넘긴다...거래소 지분 제한·스테이블코인 발행 이견 여전",
+    "publisher": "테크M",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fVEtZOEM1cjVUTE1fa3lIc0VDcjRVR1RadTBJa2JwUW1va25icEFmdzctbFhmUEhYMVRDMmV1dDZ5aWV0NFFKVmV3MjQzRUhqdVFXQjNXRVhFUnJKci12ZndKWkFqQdIBakFVX3lxTE0yeFYtbU9qczB1dFhGb0V6YUxTQ09qbGktbnhXcEo3WVZ0ay1WS19RM1d2WFJiUTlsU2lWNlR5dXNQZlhkNzlXTnFkV2dPcXNSTGZxM0ltN3Q4TGk1N0VxWVhBeVdHTVM1MGc?oc=5",
+    "matchedEntities": [
+      "org_fsc"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[테크M] 보도: '금융위 '디지털자산기본법' 결국 해 넘긴다...거래소 지분 제한·스테이블코인 발행 이견 여전' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261227_aac3",
+    "discoveredAt": "2026-12-27T09:26:12+09:00",
+    "title": "KB·한화·삼성·유진證, 토큰증권 사업 맞손…공동 인프라 구축·교차판매 추진",
+    "publisher": "더퍼블릭",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Nc0M5elF6MVpSWTAtNGRFcVJFTmdWUGNHbk95bWNlRXJsd2ZBUWRtSDJSZkNwcWk3WFloWGtXSjVJY1U0OEZITjRTeGxDVERieC1jQUpNSTk4eWJTckE5NDJmQXNHUHZpajAw0gFvQVVfeXFMT2Z0QWljbUZoNGMyd3F6VXZqTHhpUWhvemlueGRFeldSMnI0VEJTdFJGTzR1UDdxSlZaUk52WnBrQUlMSUlGdkxYcl8yLWhVUXk5X24tYTNlZDk5ZEdabmRxU1M0YnFESkxkY2oxdHFJ?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[더퍼블릭] 보도: 'KB·한화·삼성·유진證, 토큰증권 사업 맞손…공동 인프라 구축·교차판매 추진' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261226_121b",
     "discoveredAt": "2026-12-26T11:48:23+09:00",
     "title": "“토큰증권 시장 선점하자”…KB·한화·삼성·유진투자증권 손잡았다",
