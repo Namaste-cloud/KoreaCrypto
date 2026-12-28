@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261229_fad9",
+    "discoveredAt": "2026-12-29T00:53:37+09:00",
+    "title": "KB증권, 증권사 4곳과 토큰증권 협력...‘교차판매·해외 연계’ 검토",
+    "publisher": "비즈월드",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NZjVHa0tFOTZvaVlPUHNfS003SUVOMWYtcEdmVnRva1Y0LXJCM3ZIb2FRSzdiaVVVQlJ4dnRwUHJObDg1Q1QwdDVzdENoSlFsVmN5eFhFYlI4VlhkTVBFV2RtYml6elVmbU93?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[비즈월드] 보도: 'KB증권, 증권사 4곳과 토큰증권 협력...‘교차판매·해외 연계’ 검토' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261228_3e83",
     "discoveredAt": "2026-12-28T14:24:07+09:00",
     "title": "KB증권, 한화·삼성·유진투자증권과 토큰증권 사업 협력 추진 外",
