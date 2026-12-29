@@ -1,5 +1,31 @@
 [
   {
+    "id": "rev_20261229_5292",
+    "discoveredAt": "2026-12-29T16:56:37+09:00",
+    "title": "한은 '프로젝트 한강' 내년 2월 최대 50만명 실거래…운영방향에서 스테이블코인 문구는 빠졌다",
+    "publisher": "금융계",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iS0Z6N1lhRm1sM0hxVXdlTnVqS2VmZmpKNW56aHduTmxrWFlyRWdLdWFmcHNCalBBanF0ektGcWFfb0pmdkxvLUR4aXIxbHdCRDY5R08zdnRrODdWUVBMN1E1ZGxKWkXSAWtBVV95cUxOZTRVM3VEMGJZSV9BMVpCZk9pem04M0ZRXzZCbnQzRVdFcG9ReEczb0RMdXg5dzF2a0VWQlllMDFGMVI3TUVkV0ZkYllJVTMxSC13b0F5MnBzd29TeFIxYk85aHNOVnpOVUZVNA?oc=5",
+    "matchedEntities": [
+      "org_bok"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[금융계] 보도: '한은 '프로젝트 한강' 내년 2월 최대 50만명 실거래…운영방향에서 스테이블코인 문구는 빠졌다' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261229_d403",
+    "discoveredAt": "2026-12-29T16:56:37+09:00",
+    "title": "“KB·한화에 삼성·유진까지”…NH·키움과 토큰증권 ‘동맹 경쟁’",
+    "publisher": "디지털데일리",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIMklkdU5PeWZjYWtQZWRwWFp2anpaNjMzX0tEYkhwdDZaZmpaOHVtS05sRGE3SmhSeDQ2VTlHbWV1U0lRelBiYU9Oc1pZb3QzWGE0WlY0aHNvaE1hNWZHVG9fRjc?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[디지털데일리] 보도: '“KB·한화에 삼성·유진까지”…NH·키움과 토큰증권 ‘동맹 경쟁’' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261229_fad9",
     "discoveredAt": "2026-12-29T00:53:37+09:00",
     "title": "KB증권, 증권사 4곳과 토큰증권 협력...‘교차판매·해외 연계’ 검토",
