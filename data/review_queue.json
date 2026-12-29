@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261230_bc4d",
+    "discoveredAt": "2026-12-30T01:23:05+09:00",
+    "title": "[단독]신한·우리·NH, 원화코인 공동전선…네이버와 지분출자도 논의",
+    "publisher": "서울경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CM2hvby0zRURZc2xlQlJsNEk3Qk5JXzV5ZDV5RXZBSlQxOFllaUJWaEpNS3BIbzhGeTlIaWk2OVhpZzhsYWU2OFlDNC1uQVM3cGfSAVNBVV95cUxOejRoeVY2Z2V2QUtQNTNIYkFGakZ6SElKbFFDckZucnNUZ2hhM1pfVVdRUFJQN0Vvb1FXLUl1NTQ2bXNNMkJMbWNFS04wYTc2ak5QOA?oc=5",
+    "matchedEntities": [
+      "org_shinhan_fg"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[서울경제] 보도: '[단독]신한·우리·NH, 원화코인 공동전선…네이버와 지분출자도 논의' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261229_5292",
     "discoveredAt": "2026-12-29T16:56:37+09:00",
     "title": "한은 '프로젝트 한강' 내년 2월 최대 50만명 실거래…운영방향에서 스테이블코인 문구는 빠졌다",
