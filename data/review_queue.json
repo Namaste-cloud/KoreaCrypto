@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20261230_4bc4",
+    "discoveredAt": "2026-12-30T12:18:17+09:00",
+    "title": "네이버·두나무 결합 첫 관문 좌초…원화스테이블코인 판도 요동",
+    "publisher": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1d1dDM1ZfcHFCNmRtUGhmM3BIdnVpek1kVFFQYUh5UDNKSTh3cFZLM2dxcExSdzhLampzU2VnZTUwUnRvN3czbVotbzlMTHpyaDdVRmp3SlE0VDTSAWBBVV95cUxQVHFNSWZuT1dVZGpCNDkwMGtHVGF4MHlpQ2FxU09mNUJSUEZFOG5BYnRLb1lLcVRCZjJDTkdsTjBMZnprbE91N1l1cGZEdUxMYVkzQ1ExZkdBSWRSMkhzSG4?oc=5",
+    "matchedEntities": [
+      "org_upbit"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[연합뉴스] 보도: '네이버·두나무 결합 첫 관문 좌초…원화스테이블코인 판도 요동' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261230_bc4d",
     "discoveredAt": "2026-12-30T01:23:05+09:00",
     "title": "[단독]신한·우리·NH, 원화코인 공동전선…네이버와 지분출자도 논의",
