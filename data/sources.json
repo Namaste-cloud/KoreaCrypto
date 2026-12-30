@@ -1,5 +1,65 @@
 [
   {
+    "id": "src_auto_4bd47b57",
+    "title": "코스콤, '코리아 핀테크 위크 2026'서 토큰증권 플랫폼 공개 예정",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBySjltWkVENTRxUUNnYlQyZl9CTWlwX0JGeksyVHQza0FIWjlycWZmakdORDVLcmZfTDA0ZlZJQ3BRMVh1QWFRSnVuR1hwX2U4Z1dfanN5d3FLYzDSAWBBVV95cUxQTEhpdVFlVndfUTl0ejZ5alRFelVjaVhNcnZYeXN1cGlZNnJlTjR2UzNnYlBkQjJQZWhkMXVnSnllanhEeDRUckh4UGlCT2xKOWNtb3p1WHpuTHNlRkhKUEs?oc=5",
+    "publisher": "연합뉴스",
+    "docType": "언론 보도",
+    "publishedDate": "2026-10-13",
+    "eventDate": "2026-10-13",
+    "verifiedDate": "2026-12-30",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_d21af521",
+    "title": "[정책 해설] 네이버·두나무 결합 불허…원화 스테이블코인 구도 변수",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wazJYaUQ1dlNsOHlYMzltWXd5VU40MDd0UVZSV05hMDlfdGNvdkthRTdoYjROVngwWTJJa2ZqR1dKdGtrM1J0WkJR?oc=5",
+    "publisher": "코인리더스",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-30",
+    "eventDate": "2026-12-30",
+    "verifiedDate": "2026-12-30",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_3c15fe60",
+    "title": "“이러면 왜 1년 끌었나”…네이버-두나무 결합 불허에 복잡해진 셈법 [팩플]",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93VWtNb2Y2eFNFZGZTOWtScDNtWHZUMzZ5QnowQ1VhUXlPTFBNb2JPQkNYXzg3TlNJRUZUVU5rNzQyeXVNcjlYN0p1MVp0RWx4MFA5OW9nYnV2ZDZBbmZJQ3hB?oc=5",
+    "publisher": "미주중앙일보",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-30",
+    "eventDate": "2026-12-30",
+    "verifiedDate": "2026-12-30",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_6ea99830",
+    "title": "네이버 놓친 두나무, 하나금융 손잡나…스테이블코인 주도권 은행으로",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaejM1cTRSSEF2eVpuRFpfUFd0UlZ6LXl2ZGFtTWZQRVdZUTUwWmg4MDlYMDNZVy12aGJIaC1jWU1VXzZ6c3JlVW9pY3F5X1JYdGpQRU84cUUxTkk3YWJvX1ZMaUJuZDdsV1JuU2hBcWjSAXRBVV95cUxNVGd2V1BhN1hiaFVKMFhhRk5zSjJUeC1lcHBzbVA2ZWZIbG9QQVdMdDI5OVVWblVTTUVvS2dBUF9Kc1NpeWxGSHh0YWp5ZndkbVRqVDFQNjNuSW5yRENUZThqbVFnMnZvdTRGamU4S1pQUWg2WQ?oc=5",
+    "publisher": "주간한국",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-30",
+    "eventDate": "2026-12-30",
+    "verifiedDate": "2026-12-30",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
+    "id": "src_auto_d72c8799",
+    "title": "한은 디지털화폐 2차실험 개시…국고금 집행 때 예비토큰 사용",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2aWlFUGxxUVlFVUc1V3Jiak9QdDVYaEJuMVc0cTJVV3M5SHlKeWx1d29BVHhhVzdWcW5NbEEyejlYZU9Md0Q3ZGxOMzNpOWFFYndlY1J3QkFZay1jUnYxM0hXNWotWFZy?oc=5",
+    "publisher": "TradingView",
+    "docType": "언론 보도",
+    "publishedDate": "2026-12-30",
+    "eventDate": "2026-12-30",
+    "verifiedDate": "2026-12-30",
+    "evidenceLevel": "언론 보도",
+    "eventId": "evt_market_signal"
+  },
+  {
     "id": "src_auto_4bc4ffcc",
     "title": "네이버·두나무 결합 첫 관문 좌초…원화스테이블코인 판도 요동",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1d1dDM1ZfcHFCNmRtUGhmM3BIdnVpek1kVFFQYUh5UDNKSTh3cFZLM2dxcExSdzhLampzU2VnZTUwUnRvN3czbVotbzlMTHpyaDdVRmp3SlE0VDTSAWBBVV95cUxQVHFNSWZuT1dVZGpCNDkwMGtHVGF4MHlpQ2FxU09mNUJSUEZFOG5BYnRLb1lLcVRCZjJDTkdsTjBMZnprbE91N1l1cGZEdUxMYVkzQ1ExZkdBSWRSMkhzSG4?oc=5",

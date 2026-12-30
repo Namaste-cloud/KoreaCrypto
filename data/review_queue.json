@@ -1,5 +1,71 @@
 [
   {
+    "id": "rev_20261230_4bd4",
+    "discoveredAt": "2026-12-30T20:38:00+09:00",
+    "title": "코스콤, '코리아 핀테크 위크 2026'서 토큰증권 플랫폼 공개 예정",
+    "publisher": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBySjltWkVENTRxUUNnYlQyZl9CTWlwX0JGeksyVHQza0FIWjlycWZmakdORDVLcmZfTDA0ZlZJQ3BRMVh1QWFRSnVuR1hwX2U4Z1dfanN5d3FLYzDSAWBBVV95cUxQTEhpdVFlVndfUTl0ejZ5alRFelVjaVhNcnZYeXN1cGlZNnJlTjR2UzNnYlBkQjJQZWhkMXVnSnllanhEeDRUckh4UGlCT2xKOWNtb3p1WHpuTHNlRkhKUEs?oc=5",
+    "matchedEntities": [
+      "org_koscom"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[연합뉴스] 보도: '코스콤, '코리아 핀테크 위크 2026'서 토큰증권 플랫폼 공개 예정' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261230_d21a",
+    "discoveredAt": "2026-12-30T20:38:00+09:00",
+    "title": "[정책 해설] 네이버·두나무 결합 불허…원화 스테이블코인 구도 변수",
+    "publisher": "코인리더스",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wazJYaUQ1dlNsOHlYMzltWXd5VU40MDd0UVZSV05hMDlfdGNvdkthRTdoYjROVngwWTJJa2ZqR1dKdGtrM1J0WkJR?oc=5",
+    "matchedEntities": [
+      "org_upbit"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[코인리더스] 보도: '[정책 해설] 네이버·두나무 결합 불허…원화 스테이블코인 구도 변수' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261230_3c15",
+    "discoveredAt": "2026-12-30T20:38:00+09:00",
+    "title": "“이러면 왜 1년 끌었나”…네이버-두나무 결합 불허에 복잡해진 셈법 [팩플]",
+    "publisher": "미주중앙일보",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93VWtNb2Y2eFNFZGZTOWtScDNtWHZUMzZ5QnowQ1VhUXlPTFBNb2JPQkNYXzg3TlNJRUZUVU5rNzQyeXVNcjlYN0p1MVp0RWx4MFA5OW9nYnV2ZDZBbmZJQ3hB?oc=5",
+    "matchedEntities": [
+      "org_upbit"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[미주중앙일보] 보도: '“이러면 왜 1년 끌었나”…네이버-두나무 결합 불허에 복잡해진 셈법 [팩플]' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261230_6ea9",
+    "discoveredAt": "2026-12-30T20:38:00+09:00",
+    "title": "네이버 놓친 두나무, 하나금융 손잡나…스테이블코인 주도권 은행으로",
+    "publisher": "주간한국",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaejM1cTRSSEF2eVpuRFpfUFd0UlZ6LXl2ZGFtTWZQRVdZUTUwWmg4MDlYMDNZVy12aGJIaC1jWU1VXzZ6c3JlVW9pY3F5X1JYdGpQRU84cUUxTkk3YWJvX1ZMaUJuZDdsV1JuU2hBcWjSAXRBVV95cUxNVGd2V1BhN1hiaFVKMFhhRk5zSjJUeC1lcHBzbVA2ZWZIbG9QQVdMdDI5OVVWblVTTUVvS2dBUF9Kc1NpeWxGSHh0YWp5ZndkbVRqVDFQNjNuSW5yRENUZThqbVFnMnZvdTRGamU4S1pQUWg2WQ?oc=5",
+    "matchedEntities": [
+      "org_hana_sec",
+      "org_upbit"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[주간한국] 보도: '네이버 놓친 두나무, 하나금융 손잡나…스테이블코인 주도권 은행으로' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
+    "id": "rev_20261230_d72c",
+    "discoveredAt": "2026-12-30T20:38:00+09:00",
+    "title": "한은 디지털화폐 2차실험 개시…국고금 집행 때 예비토큰 사용",
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2aWlFUGxxUVlFVUc1V3Jiak9QdDVYaEJuMVc0cTJVV3M5SHlKeWx1d29BVHhhVzdWcW5NbEEyejlYZU9Md0Q3ZGxOMzNpOWFFYndlY1J3QkFZay1jUnYxM0hXNWotWFZy?oc=5",
+    "matchedEntities": [
+      "org_bok"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[TradingView] 보도: '한은 디지털화폐 2차실험 개시…국고금 집행 때 예비토큰 사용' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261230_4bc4",
     "discoveredAt": "2026-12-30T12:18:17+09:00",
     "title": "네이버·두나무 결합 첫 관문 좌초…원화스테이블코인 판도 요동",
