@@ -1,5 +1,18 @@
 [
   {
+    "id": "rev_20270102_391e",
+    "discoveredAt": "2027-01-02T05:42:26+09:00",
+    "title": "KB증권, 한화·삼성·유진투자증권과 맞손…토큰증권 협력 추진",
+    "publisher": "서울경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43S19HbFJZa0xldEVFRU1wLUtqRWQ0Z2xwb3ExcklONmN1eDVqUG9lZFFFQ1g4NFJfdzRRMGE3NFFIaEd4eWFXaWhHYnIwRDlqd3fSAVNBVV95cUxPVG8zeHA3UDRIeFM5ajRPNXZGLW94Qk5oMklOTTZwczRvM3JHRWYwS1RSOUdacFZ4RTMwQmRZaUZSYW5QUWthZGtnOEpnM2dsVUZsaw?oc=5",
+    "matchedEntities": [
+      "org_kb_sec"
+    ],
+    "issue": "신규 감지 시장 동향 (자동 수집)",
+    "details": "[서울경제] 보도: 'KB증권, 한화·삼성·유진투자증권과 맞손…토큰증권 협력 추진' 관련 시장 신호 감지. 사업 영향도 및 공식 확인 여부 검토 대기.",
+    "status": "검토 대기"
+  },
+  {
     "id": "rev_20261230_4bd4",
     "discoveredAt": "2026-12-30T20:38:00+09:00",
     "title": "코스콤, '코리아 핀테크 위크 2026'서 토큰증권 플랫폼 공개 예정",
